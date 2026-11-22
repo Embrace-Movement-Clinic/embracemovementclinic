@@ -17,12 +17,13 @@ sections:
       - **Sunday:** Closed
 
       Small group classes are back, all with Nicole. See the new class timetable below for all the times.
+    highlight: false
   - heading: Class timetable
     icon: clock
+    highlight: false
     show: timetable
   - heading: Book in now
     icon: calendar
-    highlight: true
     text: |-
       Bookings for January are open now for both one-on-one appointments and classes so you can [book online](https://book.nookal.com/bookings/book/EE4e4bFE-aEC6-E51D-2cda-aE95ddcBeb3E/location). We expect many of our classes to have a waitlist, so recommend booking early! If you want to lock in a regular booking time, call Nicole on [0434 686 261](tel:+61434686261).
 
@@ -34,14 +35,15 @@ sections:
       - label: Call Nicole on 0434 686 261
         link: tel:+61434686261
         style: secondary
+    highlight: true
   - heading: Our new patient portal
     icon: user
-    text: |-
-      We're excited to launch our new Patient Portal, where you can easily book appointments, pay invoices, message clinic staff and update your details online! Keep an eye out for your unique sign-up link in a text message soon.
+    text: We're excited to launch our new Patient Portal, where you can easily book appointments, pay invoices, message clinic staff and update your details online! Keep an eye out for your unique sign-up link in an email or text message soon.
     buttons:
       - label: Patient portal
         link: https://portal.nookal.com/EE4e4bFE-aEC6-E51D-2cda-aE95ddcBeb3E?portal=ce3D36A4-00a7-7aFa-829d-eD5478Cc37ce
         style: secondary
+    highlight: false
   - heading: Baby news from Laura!
     icon: baby
     text: |-
@@ -57,6 +59,7 @@ sections:
       - src: ../../assets/photos/charlotte.webp
         alt: Baby Charlotte in her pram, wearing a floral headband
         position: 50% 30%
+    highlight: false
   - heading: Our new website
     icon: heart
     text: |-
@@ -66,12 +69,13 @@ sections:
 
       See you soon,\
       Nicole and Laura
-    buttons:
-      - label: Explore our services
-        link: /services
-        style: secondary
     images:
       - src: ../../assets/photos/nicole-imogen.webp
         alt: Nicole holding baby Imogen over her shoulder, under festoon lights
         position: 50% 45%
+    buttons:
+      - label: Explore our services
+        link: /services
+        style: secondary
+    highlight: false
 ---
