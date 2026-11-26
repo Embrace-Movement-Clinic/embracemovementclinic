@@ -16,7 +16,9 @@ sections:
       - **Saturday:** Closed (occasional appointments on request)
       - **Sunday:** Closed
 
-      Small group classes are back, see the new class timetable below for all the times.
+      Small group classes are back! 
+
+      See the new class timetable below for all the times.
     highlight: false
   - heading: Class timetable
     icon: clock
